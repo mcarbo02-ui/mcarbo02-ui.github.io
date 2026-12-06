@@ -3,7 +3,7 @@ const MILESTONES = [
     label: "Capítulo 1",
     title: "Relieves de la naturaleza",
     description:
-      "\"Todo el mundo tiene tanto miedo a equivocarse, pero, siendo honesta, yo estoy lista para fallar.\" - Rosalía 2025",
+      "\"Todo el mundo tiene tanto miedo a equivocarse, pero, siendo honesta, yo estoy lista para fallar.\" <br>- Rosalía, 2025",
     image: "src/img/Capitulo1.jpeg",
     fullText: [
       "No todo sale siempre a la primera, y mucho menos cuando lo intentamos por primera vez. Considero que estos relieves no solo plasman la naturaleza que rodea a la universidad, sino también una lección esencial que muchas veces nos cuesta asimilar: no rendirse ni venirse abajo ante el fracaso, porque lo verdaderamente importante es aprender de nuestros errores. De hecho, creo que equivocarse es fundamental; no solo nos deja una enseñanza, sino que nos permite transformar ese tropiezo en motivación para sacar nuestra mejor versión.",
@@ -22,7 +22,7 @@ const MILESTONES = [
     label: "Capítulo 2",
     title: "El arte en las celebraciones",
     description:
-      "Un segundo capítulo marcado por el descubrimiento de nuevos espacios, detalles y perspectivas.",
+      "\"El duelo es todo el amor no expresado que nos queda por dar, un dolor hermoso que prefiero conservar como prueba de lo mucho que la quise\" <br>- Andrew Garfield, 2021",
     image: "src/img/Capitulo2.jpeg",
     fullText: [
       "Nunca antes me había planteado que el tema de la muerte pudiera tratarse y enseñarse en clase. Aunque es un asunto delicado, creo que, como todo, depende del enfoque que se le dé. De estos dos días de trabajo, considero que lo que más me ha impactado ha sido que la profesora nos diera libertad para crear lo que quisiéramos, algo poco habitual, ya que normalmente se espera que todo el alumnado haga exactamente lo mismo. Opino que fomentar esta autonomía es fundamental, puesto que todos hemos colaborado hacia un objetivo común, pero aportando cada uno desde su propia perspectiva, y es precisamente de ahí de donde nacen las diferentes opiniones que nos enriquecen.",
