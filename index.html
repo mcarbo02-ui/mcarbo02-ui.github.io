@@ -1,1 +1,101 @@
-<html>HOLA</html>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crónica — Línea del Tiempo</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500&display=swap"
+    rel="stylesheet"
+    media="print"
+    onload="this.media='all'"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Fondo animado de estrellitas -->
+  <canvas id="starfield" class="starfield" aria-hidden="true"></canvas>
+
+  <!-- Cabecera fija minimalista -->
+  <header class="site-header">
+    <div class="header-left">
+      <span class="eyebrow">Archivo Visual</span> 
+      <h1 class="site-title">Línea del Tiempo</h1>
+    </div>
+
+    <div class="header-right">
+      <div class="year-indicator" aria-live="polite">
+        <span id="current-year">Capítulo 1</span>
+      </div>
+      <div class="nav-controls" aria-label="Controles de navegación">
+        <button id="btn-prev" class="nav-btn" type="button" aria-label="Anterior">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M15 18l-6-6 6-6" />
+          </svg>
+        </button>
+        <button id="btn-next" class="nav-btn" type="button" aria-label="Siguiente">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9 18l6-6-6-6" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Contenedor principal con scroll horizontal -->
+  <main class="timeline-viewport" id="timeline-viewport" tabindex="0" aria-label="Línea del tiempo horizontal">
+    <div class="timeline-track" id="timeline-track">
+      <!-- Intro lateral -->
+      <section class="timeline-intro">
+        <span class="intro-tag">Procedimientos artísticos II</span>
+        <h2 class="intro-heading">Galería de <br /><em>aprendizaje</em></h2>
+        <p class="intro-copy">
+          Bienvenido a mis "Notas al margen del lienzo". Aquí encontrarás, en esta línea temporal, mi recorrido de exploración por distintas técnicas; pero, sobre todo, encontrarás mi historia: no solo el cómo lo hice, sino también las adversidades y los pensamientos que me surgieron al enfrentarme a ellas por primera vez. <br><br>
+El arte siempre es un reto para mí, pero… ¿para quién no? Por eso te invito a acompañarme y a sumergirte en estos capítulos conmigo.
+        </p>
+        <div class="scroll-cue">
+          <span>Marina Carbonell Sanz</span>
+          <span class="scroll-cue-line"></span>
+        </div>
+      </section>
+
+      <!-- Eje central y tarjetas generadas por JS -->
+      <div class="timeline-items" id="timeline-items">
+        <div class="timeline-axis" aria-hidden="true"></div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Barra de progreso inferior -->
+  <footer class="site-footer">
+    <div class="progress-track" aria-hidden="true">
+      <div class="progress-bar" id="progress-bar"></div>
+    </div>
+    <div class="footer-meta">
+      <span class="hint-text">Rueda del ratón · Arrastrar · Flechas ← →</span>
+      <span class="counter-text" id="counter-text">01 / 05</span>
+    </div>
+  </footer>
+
+  <!-- Modal / Lightbox elegante -->
+  <div class="modal-backdrop" id="modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <button class="modal-close" id="modal-close" type="button" aria-label="Cerrar detalle">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+          <path d="M18 6L6 18M6 6l12 12" />
+        </svg>
+      </button>
+      <div class="modal-media">
+        <img id="modal-img" src="" alt="" />
+      </div>
+      <div class="modal-body">
+        <span class="modal-year" id="modal-year"></span>
+        <h2 class="modal-title" id="modal-title"></h2>
+        <p class="modal-desc" id="modal-desc"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
