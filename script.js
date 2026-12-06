@@ -3,15 +3,39 @@ const MILESTONES = [
     label: "Capítulo 1",
     title: "Relieves de la naturaleza",
     description:
-      "El comienzo del recorrido: primeras impresiones, luz tranquila y el ritmo pausado del primer capítulo.",
-    image: "src/img/Capitulo1.jpeg"
+      "\"Todo el mundo tiene tanto miedo a equivocarse, pero, siendo honesta, yo estoy lista para fallar.\" - Rosalía 2025",
+    image: "src/img/Capitulo1.jpeg",
+    fullText: [
+      "No todo sale siempre a la primera, y mucho menos cuando lo intentamos por primera vez. Considero que estos relieves no solo plasman la naturaleza que rodea a la universidad, sino también una lección esencial que muchas veces nos cuesta asimilar: no rendirse ni venirse abajo ante el fracaso, porque lo verdaderamente importante es aprender de nuestros errores. De hecho, creo que equivocarse es fundamental; no solo nos deja una enseñanza, sino que nos permite transformar ese tropiezo en motivación para sacar nuestra mejor versión.",
+      "Creo que esta técnica es ideal para llevarla al aula, ya que ofrece un proceso en el que los niños y niñas disfrutan y aprendan a través del arte, descubren su entorno, pierden el miedo a equivocarse y se enfrentan a situaciones que les enseñan a gestionar su frustración."
+    ],
+    gallery: [
+      "src/img/Cap1_1.jpeg",
+      "src/img/Cap1_2.jpeg",
+      {
+        src: "src/img/Cap1_3.jpeg",
+        caption: "Al final, tras múltiples intentos, quedé muy orgullosa del resultado."
+      }
+    ]
   },
   {
     label: "Capítulo 2",
     title: "El arte en las celebraciones",
     description:
       "Un segundo capítulo marcado por el descubrimiento de nuevos espacios, detalles y perspectivas.",
-    image: "src/img/Capitulo2.jpeg"
+    image: "src/img/Capitulo2.jpeg",
+    fullText: [
+      "Nunca antes me había planteado que el tema de la muerte pudiera tratarse y enseñarse en clase. Aunque es un asunto delicado, creo que, como todo, depende del enfoque que se le dé. De estos dos días de trabajo, considero que lo que más me ha impactado ha sido que la profesora nos diera libertad para crear lo que quisiéramos, algo poco habitual, ya que normalmente se espera que todo el alumnado haga exactamente lo mismo. Opino que fomentar esta autonomía es fundamental, puesto que todos hemos colaborado hacia un objetivo común, pero aportando cada uno desde su propia perspectiva, y es precisamente de ahí de donde nacen las diferentes opiniones que nos enriquecen.",
+      "La actividad finalizó con una merienda y ofrenda en la que cada uno explicó a quién dedicaba su trabajo, lo que hizo que nos conociéramos un poco más y conectáramos como grupo. Al final, ha sido una celebración en la que hemos compartido y pensado en los demás. Me parece fundamental abordar estos temas en la escuela por todo lo que implican, y tengo claro que, en mi futuro como docente, lo llevaré a cabo."
+    ],
+    gallery: [
+      "src/img/Cap2_1.jpeg",
+      "src/img/Cap2_2.jpeg",
+      {
+        src: "src/img/Cap2_3.jpeg",
+        caption: "El arte de compartir y apreciar."
+      }
+    ]
   },
   {
     label: "Capítulo 3",
@@ -56,8 +80,10 @@ const btnPrev = document.getElementById("btn-prev");
 const btnNext = document.getElementById("btn-next");
 
 const modalBackdrop = document.getElementById("modal-backdrop");
+const modalCard = document.getElementById("modal-card");
 const modalClose = document.getElementById("modal-close");
 const modalImg = document.getElementById("modal-img");
+const modalGallery = document.getElementById("modal-gallery");
 const modalYear = document.getElementById("modal-year");
 const modalTitle = document.getElementById("modal-title");
 const modalDesc = document.getElementById("modal-desc");
@@ -290,14 +316,74 @@ window.addEventListener("keydown", (e) => {
  * Modal de detalle.
  */
 function openModal(item) {
-  modalImg.src = item.image;
-  modalImg.alt = item.title;
-  modalImg.onerror = () => {
-    modalImg.src = FALLBACK_SVG;
-  };
   modalYear.textContent = item.label;
   modalTitle.textContent = item.title;
-  modalDesc.textContent = item.description;
+  modalDesc.innerHTML = "";
+  modalGallery.innerHTML = "";
+  modalCard.classList.remove(
+    "modal-card--text-lg",
+    "modal-card--text-md",
+    "modal-card--text-sm"
+  );
+
+  if (item.fullText && item.gallery) {
+    modalCard.classList.add("modal-card--chapter");
+
+    const totalChars = item.fullText.join("").length;
+    if (totalChars < 500) {
+      modalCard.classList.add("modal-card--text-lg");
+    } else if (totalChars < 820) {
+      modalCard.classList.add("modal-card--text-md");
+    } else if (totalChars >= 1100) {
+      modalCard.classList.add("modal-card--text-sm");
+    }
+
+    item.fullText.forEach((paragraph) => {
+      const p = document.createElement("p");
+      p.textContent = paragraph;
+      modalDesc.appendChild(p);
+    });
+
+    item.gallery.forEach((entry, index) => {
+      const src = typeof entry === "string" ? entry : entry.src;
+      const caption = typeof entry === "string" ? "" : entry.caption;
+
+      const fig = document.createElement("figure");
+      fig.className = "modal-gallery-item";
+
+      const frame = document.createElement("div");
+      frame.className = "modal-gallery-frame";
+
+      const img = document.createElement("img");
+      img.src = src;
+      img.alt = `${item.title} — imagen ${index + 1}`;
+      img.decoding = "async";
+      img.onerror = () => {
+        img.src = FALLBACK_SVG;
+      };
+      frame.appendChild(img);
+      fig.appendChild(frame);
+
+      if (caption) {
+        const cap = document.createElement("figcaption");
+        cap.className = "modal-gallery-caption";
+        cap.textContent = caption;
+        fig.appendChild(cap);
+      }
+
+      modalGallery.appendChild(fig);
+    });
+  } else {
+    modalCard.classList.remove("modal-card--chapter");
+    modalImg.src = item.image;
+    modalImg.alt = item.title;
+    modalImg.onerror = () => {
+      modalImg.src = FALLBACK_SVG;
+    };
+    const p = document.createElement("p");
+    p.textContent = item.description;
+    modalDesc.appendChild(p);
+  }
 
   modalBackdrop.classList.add("is-open");
   modalBackdrop.setAttribute("aria-hidden", "false");

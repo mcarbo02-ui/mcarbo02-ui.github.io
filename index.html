@@ -51,7 +51,7 @@
         <h2 class="intro-heading">Galería de <br /><em>aprendizaje</em></h2>
         <p class="intro-copy">
           Bienvenido a mis "Notas al margen del lienzo". Aquí encontrarás, en esta línea temporal, mi recorrido de exploración por distintas técnicas; pero, sobre todo, encontrarás mi historia: no solo el cómo lo hice, sino también las adversidades y los pensamientos que me surgieron al enfrentarme a ellas por primera vez. <br><br>
-El arte siempre es un reto para mí, pero… ¿para quién no? Por eso te invito a acompañarme y a sumergirte en estos capítulos conmigo.
+El arte siempre ha sido un reto para mí, pero… ¿para quién no? Por eso te invito a acompañarme y a sumergirte en estos capítulos conmigo.
         </p>
         <div class="scroll-cue">
           <span>Marina Carbonell Sanz</span>
@@ -79,19 +79,20 @@ El arte siempre es un reto para mí, pero… ¿para quién no? Por eso te invito
 
   <!-- Modal / Lightbox elegante -->
   <div class="modal-backdrop" id="modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
-    <div class="modal-card">
+    <div class="modal-card" id="modal-card">
       <button class="modal-close" id="modal-close" type="button" aria-label="Cerrar detalle">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
           <path d="M18 6L6 18M6 6l12 12" />
         </svg>
       </button>
-      <div class="modal-media">
+      <div class="modal-media" id="modal-media">
         <img id="modal-img" src="" alt="" />
+        <div class="modal-gallery" id="modal-gallery"></div>
       </div>
       <div class="modal-body">
         <span class="modal-year" id="modal-year"></span>
         <h2 class="modal-title" id="modal-title"></h2>
-        <p class="modal-desc" id="modal-desc"></p>
+        <div class="modal-desc" id="modal-desc"></div>
       </div>
     </div>
   </div>

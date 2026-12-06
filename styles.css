@@ -16,8 +16,8 @@
 
   --header-h: 72px;
   --footer-h: 54px;
-  --card-w: clamp(270px, 24vw, 330px);
-  --stem-h: 28px;
+  --card-w: clamp(320px, 28vw, 400px);
+  --stem-h: 22px;
   --radius-sm: 4px;
   --radius-md: 8px;
   --shadow-subtle: 0 10px 30px -12px rgba(0, 0, 0, 0.06);
@@ -210,7 +210,7 @@ body {
   line-height: 1.65;
   color: var(--ink-secondary);
   font-weight: 300;
-  max-width: 30ch;
+  max-width: 32ch;
   text-align: justify;
   margin-bottom: 36px;
 }
@@ -377,7 +377,7 @@ body {
 .card-media {
   position: relative;
   width: 100%;
-  height: clamp(120px, 18vh, 180px);
+  height: clamp(135px, 19vh, 190px);
   overflow: hidden;
   border-radius: var(--radius-sm);
   background: var(--bg-surface);
@@ -425,7 +425,7 @@ body {
 
 .card-title {
   font-family: var(--font-serif);
-  font-size: 20px;
+  font-size: 22px;
   font-weight: 500;
   line-height: 1.2;
   color: var(--ink-primary);
@@ -433,14 +433,10 @@ body {
 }
 
 .card-desc {
-  font-size: 12.5px;
+  font-size: 14.5px;
   line-height: 1.5;
   color: var(--ink-secondary);
   font-weight: 300;
-  display: -webkit-box;
-  -webkit-line-clamp: 2;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
 }
 
 /* ==========================================================================
@@ -515,7 +511,7 @@ body {
   position: relative;
   width: min(860px, 100%);
   max-height: 88vh;
-  background: var(--bg-page);
+  background: var(--bg-elevated);
   border: 1px solid var(--line-hairline);
   border-radius: var(--radius-md);
   box-shadow: 0 30px 70px -20px rgba(0, 0, 0, 0.15);
@@ -524,6 +520,29 @@ body {
   overflow: hidden;
   transform: translateY(16px) scale(0.98);
   transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.modal-card.modal-card--chapter {
+  width: min(1560px, 96vw);
+  height: 90vh;
+  max-height: 92vh;
+  grid-template-columns: 1fr 1.15fr;
+}
+
+.modal-card.modal-card--chapter .modal-body {
+  order: 1;
+  justify-content: center;
+  padding: clamp(24px, 3.5vw, 48px);
+  border-right: 1px solid var(--line-hairline);
+}
+
+.modal-card.modal-card--chapter .modal-media {
+  order: 2;
+  padding: clamp(24px, 3.5vw, 44px);
+  overflow-y: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .modal-backdrop.is-open .modal-card {
@@ -564,6 +583,64 @@ body {
   display: block;
 }
 
+.modal-gallery {
+  display: none;
+  width: 100%;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.modal-card.modal-card--chapter #modal-img {
+  display: none;
+}
+
+.modal-card.modal-card--chapter .modal-gallery {
+  display: grid;
+}
+
+.modal-gallery-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.modal-gallery-item:nth-child(3) {
+  grid-column: 1 / -1;
+}
+
+.modal-gallery-frame {
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  border: 1px solid var(--line-hairline);
+  background: var(--bg-elevated);
+  aspect-ratio: 4 / 3;
+}
+
+.modal-gallery-item:nth-child(3) .modal-gallery-frame {
+  aspect-ratio: 16 / 9;
+}
+
+.modal-gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.modal-gallery-item:hover img {
+  transform: scale(1.03);
+}
+
+.modal-gallery-caption {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 22.5px;
+  line-height: 1.45;
+  color: var(--ink-secondary);
+  text-align: center;
+  padding: 2px 4px 0;
+}
+
 .modal-body {
   padding: clamp(28px, 4vw, 44px);
   display: flex;
@@ -595,6 +672,43 @@ body {
   font-weight: 300;
 }
 
+.modal-card.modal-card--chapter .modal-year {
+  font-size: 20.5px;
+  margin-bottom: 10px;
+}
+
+.modal-card.modal-card--chapter .modal-title {
+  font-size: clamp(29px, 3.2vw, 42px);
+  margin-bottom: 18px;
+}
+
+.modal-card.modal-card--chapter .modal-desc {
+  font-size: clamp(16px, 1.25vw, 18.5px);
+  line-height: 1.76;
+  text-align: justify;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.modal-card.modal-card--text-lg .modal-desc {
+  font-size: clamp(18.5px, 1.55vw, 21.5px);
+  line-height: 1.85;
+  gap: 18px;
+}
+
+.modal-card.modal-card--text-md .modal-desc {
+  font-size: clamp(17.5px, 1.4vw, 20px);
+  line-height: 1.82;
+  gap: 17px;
+}
+
+.modal-card.modal-card--text-sm .modal-desc {
+  font-size: clamp(14.5px, 1.1vw, 16.5px);
+  line-height: 1.68;
+  gap: 12px;
+}
+
 /* ==========================================================================
    Responsive
    ========================================================================== */
@@ -608,8 +722,20 @@ body {
     flex: 0 0 82vw;
   }
 
-  .modal-card {
+  .modal-card,
+  .modal-card.modal-card--chapter {
     grid-template-columns: 1fr;
+  }
+
+  .modal-card.modal-card--chapter .modal-body {
+    order: 1;
+    border-right: none;
+    border-bottom: 1px solid var(--line-hairline);
+  }
+
+  .modal-card.modal-card--chapter .modal-media {
+    order: 2;
+    max-height: none;
   }
 
   .modal-media {
