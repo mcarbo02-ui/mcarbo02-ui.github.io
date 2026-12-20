@@ -1,58 +1,80 @@
+const SECTION_TITLES = ["Experiencia", "Aplicación en el aula", "Reflexión"];
+
+const EXAMPLE_SECTION = {
+  paragraphs: [
+    "Este es un bloque de ejemplo para visualizar cómo se mostrará el contenido de cada sección al pulsar sobre su título.",
+    "Aquí podrás incluir tus textos, reflexiones y fotografías correspondientes a la experiencia, la aplicación en el aula o la reflexión de cada cuadro."
+  ],
+  image: "src/img/Cap1_1.jpeg",
+  caption: "Ejemplo de imagen y pie de foto dentro de la sección."
+};
+
 const MILESTONES = [
   {
-    label: "Capítulo 1",
+    label: "Cuadro 1",
     title: "Relieves de la naturaleza",
     description:
       "\"Todo el mundo tiene tanto miedo a equivocarse, pero, siendo honesta, yo estoy lista para fallar.\" <br>- Rosalía, 2025",
     image: "src/img/Capitulo1.jpeg",
-    fullText: [
-      "No todo sale siempre a la primera, y mucho menos cuando lo intentamos por primera vez. Considero que estos relieves no solo plasman la naturaleza que rodea a la universidad, sino también una lección esencial que muchas veces nos cuesta asimilar: no rendirse ni venirse abajo ante el fracaso, porque lo verdaderamente importante es aprender de nuestros errores. De hecho, creo que equivocarse es fundamental; no solo nos deja una enseñanza, sino que nos permite transformar ese tropiezo en motivación para sacar nuestra mejor versión.",
-      "Creo que esta técnica es ideal para llevarla al aula, ya que ofrece un proceso en el que los niños y niñas disfrutan y aprendan a través del arte, descubren su entorno, pierden el miedo a equivocarse y se enfrentan a situaciones que les enseñan a gestionar su frustración."
-    ],
-    gallery: [
-      "src/img/Cap1_1.jpeg",
-      "src/img/Cap1_2.jpeg",
-      {
-        src: "src/img/Cap1_3.jpeg",
-        caption: "Al final, tras múltiples intentos, quedé muy orgullosa del resultado."
+    sections: {
+      "Experiencia": {
+        paragraphs: [
+          "Nunca había probado esta técnica de relieves con yeso. Sí que había trabajado antes con la arcilla, pero me ha parecido muy interesante ver cómo interactúan ambos materiales, sus distintos tiempos de secado y la diferencia de acabados. Algo clave que descubrí es la importancia de que los moldes tengan suficiente grosor para que la pieza no se estropee; de hecho, necesité varios intentos hasta lograr que una figura saliera entera sin romperse. Por otro lado, me llamó mucho la atención que no todos los elementos de la naturaleza se plasmaban igual: si querías un resultado más marcado, convenía elegir piezas con texturas pronunciadas, puntas o semillas, y comprobar esa diferencia me resultó muy interesante. Otra cosa que me encantó fue que después cada uno pintara sus figuras como quisiera, lo que hizo que surgieran combinaciones muy variadas y algunas que nunca hubiera imaginado. Considero que esta técnica tiene algo muy especial, no solo por todo lo que aprendes durante el proceso, sino también porque el resultado final refleja tanto la diversidad de la naturaleza que rodea nuestra facultad como la variedad de personalidades de nuestra clase."
+        ],
+        images: [
+          "src/img/Cap1_1.jpeg",
+          "src/img/Cap1_2.jpeg",
+          "src/img/Cap1_3.jpeg"
+        ],
+        groupCaption: "Materiales: Yeso y arcilla"
+      },
+      "Aplicación en el aula": {
+        paragraphs: [
+          "Creo que es una técnica ideal para llevar al aula, ya que permite que el alumnado disfrute y aprenda a través del arte, explore su entorno, pierda el miedo a equivocarse y sepa gestionar la frustración cuando algo no sale a la primera. Además, el resultado es muy vistoso y permite trabajar contenidos de muchas otras áreas."
+        ],
+        images: [
+          "src/img/Cap1_1.jpeg",
+          "src/img/Cap1_2.jpeg",
+          "src/img/Cap1_3.jpeg"
+        ],
+        groupCaption: "Materiales: Yeso y arcilla"
+      },
+      "Reflexión": {
+        paragraphs: [
+          "No todo sale bien al principio, y menos aún cuando probamos algo por primera vez. Considero que estos relieves no solo plasman la naturaleza que rodea a la universidad, sino también una lección esencial que muchas veces nos cuesta asimilar: no rendirse ni venirse abajo ante el fracaso, porque lo verdaderamente importante es aprender de nuestros errores. De hecho, creo que equivocarse es fundamental; no solo nos deja una enseñanza, sino que me gusta pensar que el fracaso es el motor que a veces podemos llegar a necesitar para motivarnos y sacar nuestra mejor versión."
+        ],
+        images: [
+          "src/img/Cap1_1.jpeg",
+          "src/img/Cap1_2.jpeg",
+          "src/img/Cap1_3.jpeg"
+        ],
+        groupCaption: "Materiales: Yeso y arcilla"
       }
-    ]
+    }
   },
   {
-    label: "Capítulo 2",
+    label: "Cuadro 2",
     title: "El arte en las celebraciones",
     description:
       "\"El duelo es todo el amor no expresado que nos queda por dar, un dolor hermoso que prefiero conservar como prueba de lo mucho que la quise\" <br>- Andrew Garfield, 2021",
-    image: "src/img/Capitulo2.jpeg",
-    fullText: [
-      "Nunca antes me había planteado que el tema de la muerte pudiera tratarse y enseñarse en clase. Aunque es un asunto delicado, creo que, como todo, depende del enfoque que se le dé. De estos dos días de trabajo, considero que lo que más me ha impactado ha sido que la profesora nos diera libertad para crear lo que quisiéramos, algo poco habitual, ya que normalmente se espera que todo el alumnado haga exactamente lo mismo. Opino que fomentar esta autonomía es fundamental, puesto que todos hemos colaborado hacia un objetivo común, pero aportando cada uno desde su propia perspectiva, y es precisamente de ahí de donde nacen las diferentes opiniones que nos enriquecen.",
-      "La actividad finalizó con una merienda y ofrenda en la que cada uno explicó a quién dedicaba su trabajo, lo que hizo que nos conociéramos un poco más y conectáramos como grupo. Al final, ha sido una celebración en la que hemos compartido y pensado en los demás. Me parece fundamental abordar estos temas en la escuela por todo lo que implican, y tengo claro que, en mi futuro como docente, lo llevaré a cabo."
-    ],
-    gallery: [
-      "src/img/Cap2_1.jpeg",
-      "src/img/Cap2_2.jpeg",
-      {
-        src: "src/img/Cap2_3.jpeg",
-        caption: "El arte de compartir y apreciar."
-      }
-    ]
+    image: "src/img/Capitulo2.jpeg"
   },
   {
-    label: "Capítulo 3",
+    label: "Cuadro 3",
     title: "La instalación artística",
     description:
       "La mitad del camino: equilibrio entre lo recorrido y lo que aún queda por descubrir.",
     image: "src/img/Capitulo3.jpeg"
   },
   {
-    label: "Capítulo 4",
+    label: "Cuadro 4",
     title: "Bordando el impacto",
     description:
       "Momentos de calma para observar los matices, las texturas y la atmósfera del cuarto capítulo.",
     image: "src/img/Capitulo4.jpeg"
   },
   {
-    label: "Capítulo 5",
+    label: "Cuadro 5",
     title: "Máscaras en la Educación Infantil",
     description:
       "El quinto y último capítulo reúne todo lo vivido en una imagen serena de despedida.",
@@ -72,7 +94,6 @@ const FALLBACK_SVG =
 
 const viewport = document.getElementById("timeline-viewport");
 const itemsContainer = document.getElementById("timeline-items");
-const axisEl = itemsContainer.querySelector(".timeline-axis");
 const progressBar = document.getElementById("progress-bar");
 const currentYearEl = document.getElementById("current-year");
 const counterTextEl = document.getElementById("counter-text");
@@ -82,43 +103,41 @@ const btnNext = document.getElementById("btn-next");
 const modalBackdrop = document.getElementById("modal-backdrop");
 const modalCard = document.getElementById("modal-card");
 const modalClose = document.getElementById("modal-close");
-const modalImg = document.getElementById("modal-img");
-const modalGallery = document.getElementById("modal-gallery");
+const modalMenuView = document.getElementById("modal-menu-view");
+const modalSections = document.getElementById("modal-sections");
 const modalYear = document.getElementById("modal-year");
 const modalTitle = document.getElementById("modal-title");
-const modalDesc = document.getElementById("modal-desc");
+const modalDetailView = document.getElementById("modal-detail-view");
+const modalBack = document.getElementById("modal-back");
+const modalDetailKicker = document.getElementById("modal-detail-kicker");
+const modalDetailTitle = document.getElementById("modal-detail-title");
+const modalDetailDesc = document.getElementById("modal-detail-desc");
+const modalDetailMedia = document.getElementById("modal-detail-media");
 
 let cardElements = [];
 let cardCenters = [];
 let scrollTicking = false;
 
 /**
- * Construye los hitos alternando arriba (top) y abajo (bottom).
+ * Construye cada capítulo como un cuadro enmarcado con su cartel debajo.
  */
 function renderTimeline() {
   const fragment = document.createDocumentFragment();
 
   MILESTONES.forEach((item, index) => {
-    const positionClass = index % 2 === 0 ? "timeline-item--top" : "timeline-item--bottom";
-
     const article = document.createElement("article");
-    article.className = `timeline-item ${positionClass}`;
+    article.className = "timeline-item";
     article.dataset.index = String(index);
     article.dataset.label = item.label;
-
-    const stem = document.createElement("span");
-    stem.className = "timeline-stem";
-    stem.setAttribute("aria-hidden", "true");
-
-    const node = document.createElement("span");
-    node.className = "timeline-node";
-    node.setAttribute("aria-hidden", "true");
 
     const card = document.createElement("div");
     card.className = "timeline-card";
     card.setAttribute("role", "button");
     card.setAttribute("tabindex", "0");
     card.setAttribute("aria-label", `${item.label}: ${item.title}`);
+
+    const frame = document.createElement("div");
+    frame.className = "card-frame";
 
     const media = document.createElement("div");
     media.className = "card-media";
@@ -132,7 +151,17 @@ function renderTimeline() {
     img.addEventListener("error", () => {
       img.src = FALLBACK_SVG;
     });
+    const frameOverlay = document.createElement("img");
+    frameOverlay.className = "frame-overlay";
+    frameOverlay.src = "src/img/MarcoCuadro.jpeg";
+    frameOverlay.alt = "";
+    frameOverlay.setAttribute("aria-hidden", "true");
+    frameOverlay.decoding = "async";
+    frameOverlay.draggable = false;
+
     media.appendChild(img);
+    frame.appendChild(media);
+    frame.appendChild(frameOverlay);
 
     const content = document.createElement("div");
     content.className = "card-content";
@@ -144,21 +173,19 @@ function renderTimeline() {
       <p class="card-desc">${item.description}</p>
     `;
 
-    card.appendChild(media);
+    card.appendChild(frame);
     card.appendChild(content);
 
     card.addEventListener("click", () => {
-      if (!dragState.moved) openModal(item);
+      if (!dragState.moved) openModal(item, frame);
     });
     card.addEventListener("keydown", (e) => {
       if (e.key === "Enter" || e.key === " ") {
         e.preventDefault();
-        openModal(item);
+        openModal(item, frame);
       }
     });
 
-    article.appendChild(stem);
-    article.appendChild(node);
     article.appendChild(card);
     fragment.appendChild(article);
   });
@@ -172,11 +199,6 @@ function renderTimeline() {
 function cacheCardCenters() {
   const containerOffset = itemsContainer.offsetLeft;
   cardCenters = cardElements.map((el) => containerOffset + el.offsetLeft + el.offsetWidth / 2);
-
-  if (axisEl && cardElements.length > 0) {
-    const lastEl = cardElements[cardElements.length - 1];
-    axisEl.style.width = `${lastEl.offsetLeft + lastEl.offsetWidth / 2}px`;
-  }
 }
 
 /**
@@ -238,14 +260,21 @@ function updateCounter(index) {
 }
 
 /**
- * Convierte el scroll vertical de la rueda del ratón en desplazamiento horizontal.
+ * Convierte el scroll vertical de la rueda del ratón en cambio de cuadro (uno por vez).
  */
+let wheelLocked = false;
+
 viewport.addEventListener(
   "wheel",
   (e) => {
     if (Math.abs(e.deltaY) > Math.abs(e.deltaX)) {
       e.preventDefault();
-      viewport.scrollLeft += e.deltaY * 1.15;
+      if (wheelLocked || Math.abs(e.deltaY) < 4) return;
+      wheelLocked = true;
+      scrollByStep(e.deltaY > 0 ? 1 : -1);
+      setTimeout(() => {
+        wheelLocked = false;
+      }, 360);
     }
   },
   { passive: false }
@@ -255,6 +284,7 @@ viewport.addEventListener("scroll", onViewportScroll, { passive: true });
 window.addEventListener("resize", () => {
   cacheCardCenters();
   onViewportScroll();
+  if (!modalDetailView.hidden) fitDetailText();
 });
 
 /**
@@ -296,7 +326,7 @@ window.addEventListener("pointerup", () => {
  * Botones y teclado para navegar paso a paso.
  */
 function scrollByStep(direction) {
-  const step = Math.min(420, viewport.clientWidth * 0.65);
+  const step = viewport.clientWidth;
   viewport.scrollBy({ left: direction * step, behavior: "smooth" });
 }
 
@@ -305,7 +335,13 @@ btnNext.addEventListener("click", () => scrollByStep(1));
 
 window.addEventListener("keydown", (e) => {
   if (modalBackdrop.classList.contains("is-open")) {
-    if (e.key === "Escape") closeModal();
+    if (e.key === "Escape") {
+      if (!modalDetailView.hidden) {
+        showMenuView();
+      } else {
+        closeModal();
+      }
+    }
     return;
   }
   if (e.key === "ArrowRight") scrollByStep(1);
@@ -313,84 +349,143 @@ window.addEventListener("keydown", (e) => {
 });
 
 /**
- * Modal de detalle.
+ * Modal de detalle: muestra las 3 secciones y abre el bloque de ejemplo al pulsar.
  */
-function openModal(item) {
-  modalYear.textContent = item.label;
-  modalTitle.textContent = item.title;
-  modalDesc.innerHTML = "";
-  modalGallery.innerHTML = "";
-  modalCard.classList.remove(
-    "modal-card--text-lg",
-    "modal-card--text-md",
-    "modal-card--text-sm"
-  );
+function showMenuView() {
+  modalCard.classList.remove("modal-card--detail");
+  modalDetailView.hidden = true;
+  modalMenuView.hidden = false;
+}
 
-  if (item.fullText && item.gallery) {
-    modalCard.classList.add("modal-card--chapter");
+const modalDetailBody = modalDetailView.querySelector(".modal-detail-body");
 
-    const totalChars = item.fullText.join("").length;
-    if (totalChars < 500) {
-      modalCard.classList.add("modal-card--text-lg");
-    } else if (totalChars < 820) {
-      modalCard.classList.add("modal-card--text-md");
-    } else if (totalChars >= 1100) {
-      modalCard.classList.add("modal-card--text-sm");
+function fitDetailText() {
+  let size = 18.5;
+  let line = 1.76;
+  modalDetailDesc.style.fontSize = `${size}px`;
+  modalDetailDesc.style.lineHeight = String(line);
+
+  while (modalDetailBody.scrollHeight > modalDetailBody.clientHeight && size > 14.5) {
+    size -= 0.5;
+    line = Math.max(1.56, line - 0.02);
+    modalDetailDesc.style.fontSize = `${size}px`;
+    modalDetailDesc.style.lineHeight = line.toFixed(2);
+  }
+}
+
+function openSectionDetail(item, sectionTitle) {
+  const data = (item.sections && item.sections[sectionTitle]) || EXAMPLE_SECTION;
+
+  modalDetailKicker.textContent = `${item.label} · ${item.title}`;
+  modalDetailTitle.textContent = sectionTitle;
+  modalDetailDesc.innerHTML = "";
+  modalDetailMedia.innerHTML = "";
+  modalDetailBody.scrollTop = 0;
+
+  data.paragraphs.forEach((text) => {
+    const p = document.createElement("p");
+    p.textContent = text;
+    modalDetailDesc.appendChild(p);
+  });
+
+  const galleryItems = data.images
+    ? data.images
+    : [{ src: data.image, caption: data.caption }];
+
+  galleryItems.forEach((entry, index) => {
+    const src = typeof entry === "string" ? entry : entry.src;
+    const caption = typeof entry === "string" ? "" : entry.caption;
+
+    const fig = document.createElement("figure");
+    fig.className = "modal-detail-figure";
+
+    const frame = document.createElement("div");
+    frame.className = "modal-detail-frame";
+
+    const img = document.createElement("img");
+    img.src = src;
+    img.alt = `${item.title} — ${sectionTitle} (${index + 1})`;
+    img.decoding = "async";
+    img.onerror = () => {
+      img.src = FALLBACK_SVG;
+    };
+    frame.appendChild(img);
+    fig.appendChild(frame);
+
+    if (caption) {
+      const cap = document.createElement("figcaption");
+      cap.className = "modal-detail-caption";
+      cap.textContent = caption;
+      fig.appendChild(cap);
     }
 
-    item.fullText.forEach((paragraph) => {
-      const p = document.createElement("p");
-      p.textContent = paragraph;
-      modalDesc.appendChild(p);
-    });
+    modalDetailMedia.appendChild(fig);
+  });
 
-    item.gallery.forEach((entry, index) => {
-      const src = typeof entry === "string" ? entry : entry.src;
-      const caption = typeof entry === "string" ? "" : entry.caption;
+  if (data.groupCaption) {
+    const groupCap = document.createElement("p");
+    groupCap.className = "modal-detail-group-caption";
+    groupCap.textContent = data.groupCaption;
+    modalDetailMedia.appendChild(groupCap);
+  }
+  modalMenuView.hidden = true;
+  modalDetailView.hidden = false;
+  modalCard.classList.add("modal-card--detail");
+  requestAnimationFrame(fitDetailText);
+}
 
-      const fig = document.createElement("figure");
-      fig.className = "modal-gallery-item";
+function openModal(item, sourceEl) {
+  modalYear.textContent = item.label;
+  modalTitle.textContent = item.title;
+  modalSections.innerHTML = "";
+  showMenuView();
 
-      const frame = document.createElement("div");
-      frame.className = "modal-gallery-frame";
+  SECTION_TITLES.forEach((sectionTitle, idx) => {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "modal-section-btn";
+    btn.innerHTML = `
+      <span class="modal-section-left">
+        <span class="modal-section-num">0${idx + 1}</span>
+        <span class="modal-section-name">${sectionTitle}</span>
+      </span>
+      <span class="modal-section-arrow" aria-hidden="true">→</span>
+    `;
+    btn.addEventListener("click", () => openSectionDetail(item, sectionTitle));
+    modalSections.appendChild(btn);
+  });
 
-      const img = document.createElement("img");
-      img.src = src;
-      img.alt = `${item.title} — imagen ${index + 1}`;
-      img.decoding = "async";
-      img.onerror = () => {
-        img.src = FALLBACK_SVG;
-      };
-      frame.appendChild(img);
-      fig.appendChild(frame);
+  modalBackdrop.style.setProperty("--painting-bg", `url("${item.image}")`);
 
-      if (caption) {
-        const cap = document.createElement("figcaption");
-        cap.className = "modal-gallery-caption";
-        cap.textContent = caption;
-        fig.appendChild(cap);
-      }
+  if (sourceEl) {
+    const rect = sourceEl.getBoundingClientRect();
+    const cx = rect.left + rect.width / 2;
+    const cy = rect.top + rect.height / 2;
+    const dx = cx - window.innerWidth / 2;
+    const dy = cy - window.innerHeight / 2;
 
-      modalGallery.appendChild(fig);
-    });
+    modalCard.style.setProperty("--origin-x", `${dx}px`);
+    modalCard.style.setProperty("--origin-y", `${dy}px`);
+    modalCard.style.setProperty("--origin-scale", "0.24");
+    document.body.style.setProperty("--zoom-origin", `${cx}px ${cy}px`);
   } else {
-    modalCard.classList.remove("modal-card--chapter");
-    modalImg.src = item.image;
-    modalImg.alt = item.title;
-    modalImg.onerror = () => {
-      modalImg.src = FALLBACK_SVG;
-    };
-    const p = document.createElement("p");
-    p.textContent = item.description;
-    modalDesc.appendChild(p);
+    modalCard.style.setProperty("--origin-x", "0px");
+    modalCard.style.setProperty("--origin-y", "0px");
+    modalCard.style.setProperty("--origin-scale", "0.92");
+    document.body.style.setProperty("--zoom-origin", "50% 50%");
   }
 
+  void modalCard.offsetWidth;
+  document.body.classList.add("is-modal-open");
   modalBackdrop.classList.add("is-open");
   modalBackdrop.setAttribute("aria-hidden", "false");
   modalClose.focus();
 }
 
+modalBack.addEventListener("click", showMenuView);
+
 function closeModal() {
+  document.body.classList.remove("is-modal-open");
   modalBackdrop.classList.remove("is-open");
   modalBackdrop.setAttribute("aria-hidden", "true");
 }
@@ -400,103 +495,7 @@ modalBackdrop.addEventListener("click", (e) => {
   if (e.target === modalBackdrop) closeModal();
 });
 
-/**
- * Estrellitas minimalistas en el fondo con movimiento suave.
- */
-function initStarfield() {
-  const canvas = document.getElementById("starfield");
-  if (!canvas) return;
-  const ctx = canvas.getContext("2d");
-  if (!ctx) return;
-
-  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const STAR_COUNT = 55;
-  let width = 0;
-  let height = 0;
-  let stars = [];
-
-  function resize() {
-    const dpr = Math.min(window.devicePixelRatio || 1, 2);
-    width = window.innerWidth;
-    height = window.innerHeight;
-    canvas.width = width * dpr;
-    canvas.height = height * dpr;
-    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-  }
-
-  function createStars() {
-    stars = Array.from({ length: STAR_COUNT }, (_, i) => ({
-      x: Math.random() * width,
-      y: Math.random() * height,
-      size: i % 3 === 0 ? 8 + Math.random() * 8 : 2.5 + Math.random() * 2.5,
-      isSparkle: i % 3 === 0,
-      vx: (Math.random() - 0.35) * 0.22,
-      vy: -(0.14 + Math.random() * 0.26),
-      alpha: 0.55 + Math.random() * 0.4,
-      phase: Math.random() * Math.PI * 2,
-      twinkleSpeed: 0.015 + Math.random() * 0.02,
-      isWhite: i % 3 !== 0
-    }));
-  }
-
-  function drawSparkle(x, y, r, color) {
-    ctx.fillStyle = color;
-    ctx.beginPath();
-    ctx.moveTo(x, y - r);
-    ctx.quadraticCurveTo(x, y, x + r, y);
-    ctx.quadraticCurveTo(x, y, x, y + r);
-    ctx.quadraticCurveTo(x, y, x - r, y);
-    ctx.quadraticCurveTo(x, y, x, y - r);
-    ctx.fill();
-  }
-
-  function frame() {
-    ctx.clearRect(0, 0, width, height);
-
-    for (const s of stars) {
-      if (!reduceMotion) {
-        s.x += s.vx;
-        s.y += s.vy;
-        s.phase += s.twinkleSpeed;
-
-        if (s.y < -12) s.y = height + 12;
-        if (s.x < -12) s.x = width + 12;
-        if (s.x > width + 12) s.x = -12;
-      }
-
-      const opacity = Math.max(0.3, Math.min(1, s.alpha + Math.sin(s.phase) * 0.25));
-      const color = s.isWhite
-        ? `rgba(255, 255, 255, ${opacity.toFixed(2)})`
-        : `rgba(155, 118, 210, ${(opacity * 0.85).toFixed(2)})`;
-
-      if (s.isSparkle) {
-        drawSparkle(s.x, s.y, s.size, color);
-      } else {
-        ctx.fillStyle = color;
-        ctx.beginPath();
-        ctx.arc(s.x, s.y, s.size, 0, Math.PI * 2);
-        ctx.fill();
-      }
-    }
-
-    if (!reduceMotion) {
-      requestAnimationFrame(frame);
-    }
-  }
-
-  resize();
-  createStars();
-  frame();
-
-  window.addEventListener("resize", () => {
-    resize();
-    createStars();
-    if (reduceMotion) frame();
-  });
-}
-
 // Inicialización
 renderTimeline();
 setupRevealObserver();
 updateProgress();
-initStarfield();

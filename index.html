@@ -13,14 +13,10 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <!-- Fondo animado de estrellitas -->
-  <canvas id="starfield" class="starfield" aria-hidden="true"></canvas>
-
   <!-- Cabecera fija minimalista -->
   <header class="site-header">
     <div class="header-left">
-      <span class="eyebrow">Archivo Visual</span> 
-      <h1 class="site-title">Línea del Tiempo</h1>
+      <h1 class="site-title">Museo Marcarsa</h1>
     </div>
 
     <div class="header-right">
@@ -42,29 +38,26 @@
     </div>
   </header>
 
-  <!-- Contenedor principal con scroll horizontal -->
-  <main class="timeline-viewport" id="timeline-viewport" tabindex="0" aria-label="Línea del tiempo horizontal">
-    <div class="timeline-track" id="timeline-track">
-      <!-- Intro lateral -->
-      <section class="timeline-intro">
-        <span class="intro-tag">Procedimientos artísticos II</span>
-        <h2 class="intro-heading">Galería de <br /><em>aprendizaje</em></h2>
-        <p class="intro-copy">
-          Bienvenido a mis "Notas al margen del lienzo". Aquí encontrarás, en esta línea temporal, mi recorrido de exploración por distintas técnicas; pero, sobre todo, encontrarás mi historia: no solo el cómo lo hice, sino también las adversidades y los pensamientos que me surgieron al enfrentarme a ellas por primera vez. <br><br>
+  <!-- Contenedor principal: Intro fija a la izquierda + Galería con pared a la derecha -->
+  <div class="gallery-layout">
+    <!-- Intro lateral fija -->
+    <aside class="timeline-intro">
+      <span class="intro-tag">Procedimientos artísticos II</span>
+      <h2 class="intro-heading">Galería de <br /><em>aprendizaje</em></h2>
+      <p class="intro-copy">
+        Bienvenido a mis "Notas al margen del lienzo". Aquí encontrarás, en esta línea temporal, mi recorrido de exploración por distintas técnicas; pero, sobre todo, encontrarás mi historia: no solo el cómo lo hice, sino también las adversidades y los pensamientos que me surgieron al enfrentarme a ellas por primera vez. <br><br>
 El arte siempre ha sido un reto para mí, pero… ¿para quién no? Por eso te invito a acompañarme y a sumergirte en estos capítulos conmigo.
-        </p>
-        <div class="scroll-cue">
-          <span>Marina Carbonell Sanz</span>
-          <span class="scroll-cue-line"></span>
-        </div>
-      </section>
-
-      <!-- Eje central y tarjetas generadas por JS -->
-      <div class="timeline-items" id="timeline-items">
-        <div class="timeline-axis" aria-hidden="true"></div>
+      </p>
+      <div class="scroll-cue">
+        <span>Marina Carbonell Sanz</span>
       </div>
-    </div>
-  </main>
+    </aside>
+
+    <!-- Visor horizontal de cuadros (uno por vez centrado en la pared) -->
+    <main class="timeline-viewport" id="timeline-viewport" tabindex="0" aria-label="Galería de capítulos">
+      <div class="timeline-items" id="timeline-items"></div>
+    </main>
+  </div>
 
   <!-- Barra de progreso inferior -->
   <footer class="site-footer">
@@ -77,7 +70,7 @@ El arte siempre ha sido un reto para mí, pero… ¿para quién no? Por eso te i
     </div>
   </footer>
 
-  <!-- Modal / Lightbox elegante -->
+  <!-- Modal / Lightbox elegante ("Dentro del Cuadro") -->
   <div class="modal-backdrop" id="modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
     <div class="modal-card" id="modal-card">
       <button class="modal-close" id="modal-close" type="button" aria-label="Cerrar detalle">
@@ -85,14 +78,23 @@ El arte siempre ha sido un reto para mí, pero… ¿para quién no? Por eso te i
           <path d="M18 6L6 18M6 6l12 12" />
         </svg>
       </button>
-      <div class="modal-media" id="modal-media">
-        <img id="modal-img" src="" alt="" />
-        <div class="modal-gallery" id="modal-gallery"></div>
-      </div>
-      <div class="modal-body">
+
+      <!-- Vista 1: Índice minimalista con las 3 secciones -->
+      <div class="modal-menu-view" id="modal-menu-view">
         <span class="modal-year" id="modal-year"></span>
         <h2 class="modal-title" id="modal-title"></h2>
-        <div class="modal-desc" id="modal-desc"></div>
+        <nav class="modal-sections" id="modal-sections" aria-label="Secciones del cuadro"></nav>
+      </div>
+
+      <!-- Vista 2: Bloque de detalle de la sección seleccionada -->
+      <div class="modal-detail-view" id="modal-detail-view" hidden>
+        <div class="modal-detail-body">
+          <button class="modal-back" id="modal-back" type="button">← Volver</button>
+          <span class="modal-year" id="modal-detail-kicker"></span>
+          <h3 class="modal-title" id="modal-detail-title"></h3>
+          <div class="modal-desc" id="modal-detail-desc"></div>
+        </div>
+        <div class="modal-detail-media" id="modal-detail-media"></div>
       </div>
     </div>
   </div>
