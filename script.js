@@ -14,7 +14,7 @@ const MILESTONES = [
     label: "Cuadro 1",
     title: "Relieves de la naturaleza",
     description:
-      "\"Todo el mundo tiene tanto miedo a equivocarse, pero, siendo honesta, yo estoy lista para fallar.\" <br>- Rosalía, 2025",
+      "“Todo el mundo tiene tanto miedo a equivocarse, pero, siendo honesta, yo estoy lista para fallar.” <br>- Rosalía, 2025",
     image: "src/img/Capitulo1.jpeg",
     sections: {
       "Experiencia": {
@@ -26,7 +26,7 @@ const MILESTONES = [
           "src/img/Cap1_2.jpeg",
           "src/img/Cap1_3.jpeg"
         ],
-        groupCaption: "Materiales: Yeso y arcilla"
+        groupCaption: "Materiales: Yeso y arcilla."
       },
       "Aplicación en el aula": {
         paragraphs: [
@@ -37,7 +37,7 @@ const MILESTONES = [
           "src/img/Cap1_2.jpeg",
           "src/img/Cap1_3.jpeg"
         ],
-        groupCaption: "Materiales: Yeso y arcilla"
+        groupCaption: "Materiales: Yeso y arcilla."
       },
       "Reflexión": {
         paragraphs: [
@@ -48,7 +48,7 @@ const MILESTONES = [
           "src/img/Cap1_2.jpeg",
           "src/img/Cap1_3.jpeg"
         ],
-        groupCaption: "Materiales: Yeso y arcilla"
+        groupCaption: "Materiales: Yeso y arcilla."
       }
     }
   },
@@ -56,29 +56,205 @@ const MILESTONES = [
     label: "Cuadro 2",
     title: "El arte en las celebraciones",
     description:
-      "\"El duelo es todo el amor no expresado que nos queda por dar, un dolor hermoso que prefiero conservar como prueba de lo mucho que la quise\" <br>- Andrew Garfield, 2021",
-    image: "src/img/Capitulo2.jpeg"
+      "“Grief is all the unexpressed love that remains for us to give, a beautiful pain that I prefer to keep as proof of how much I loved her.” - Andrew Garfield (2021)",
+    image: "src/img/Capitulo2.jpeg",
+    sections: {
+      "Experiencia": {
+        paragraphs: [
+          "La profesora nos permitió que trabajásemos distintas técnicas siempre y cuando nos ciñéramos a la temática. Yo decidí trabajar con la arcilla. Lo que me sorprendió de mi trabajo fue que no me costara hacer la pieza, sino pintarla; eso fue porque en mi cabeza tenía visualizado un resultado y, a medida que iba pintándola, mis expectativas no se iban cumpliendo. Para intentar frenar los pensamientos negativos, me tomé un momento de descanso e hice otra cosa. Para mi sorpresa, cuando volví a coger la pieza, me gustó cada vez más. La actividad finalizó con una merienda y ofrenda en la que cada uno explicó a quién dedicaba su trabajo, lo que hizo que nos conociéramos un poco más y conectáramos como grupo."
+        ],
+        images: [
+          "src/img/Cap2_1.jpeg",
+          "src/img/Cap2_2.jpeg",
+          "src/img/Cap2_3.jpeg"
+        ],
+        groupCaption: "Materiales: Arcilla y témpera."
+      },
+      "Aplicación en el aula": {
+        paragraphs: [
+          "Me parece fundamental llevar las celebraciones a los colegios, no solo las de nuestro país, sino también enseñarles el mundo. Sinceramente, no encuentro mejor manera de hacerlo que a través del arte. Lo más importante de llevar esta técnica al aula no son solo los valores que hay detrás de cada celebración, sino el enfoque que le hemos dado en clase, es decir, cómo la hemos llevado a cabo. Hemos trabajo en equipo y cada uno ha tenido su propio papel. Opino que si cada alumn@ puede elegir lo que quieren hacer genera que trabajen con más ganas y que, al juntarlo todo, quede un resultado mucho más completo. Personalmente considero que fomentar esta autonomía es fundamental, puesto que todos hemos colaborado hacia un objetivo común, pero aportando cada uno desde su propia perspectiva, y es precisamente de ahí de donde nacen las diferentes opiniones que nos enriquecen. Además, celebrar este tipo de actividades en clase genera una ilusión especial y hace que los niños y niñas disfruten mucho más del aprendizaje."
+        ],
+        images: [
+          "src/img/Cap2_1.jpeg",
+          "src/img/Cap2_2.jpeg",
+          "src/img/Cap2_3.jpeg"
+        ],
+        groupCaption: "Materiales: Arcilla y témpera."
+      },
+      "Reflexión": {
+        paragraphs: [
+          "Una de las cosas que me ha enseñado este trabajo es cómo a veces nos ponemos piedras a nosotros mismos, y creo que muchas veces somos nosotros los que nos complicamos las cosas. Me ha encantado el cierre que ha tenido esta actividad ya que ha sido una celebración en la que hemos compartido y pensado en los demás. Me parece fundamental abordar estos temas en la escuela por todo lo que implican, y tengo claro que, en mi futuro como docente, lo llevaré a cabo. Además, nunca antes me había planteado que el tema de la muerte pudiera tratarse y enseñarse en clase. Aunque considero que es un asunto delicado, creo que, como todo, depende del enfoque que se le dé, por lo que no hay que darle la espalda a esas conversaciones que nos pueden producir incomodidad ya que son esenciales para entendernos mejor."
+        ],
+        images: [
+          "src/img/Cap2_1.jpeg",
+          "src/img/Cap2_2.jpeg",
+          "src/img/Cap2_3.jpeg"
+        ],
+        groupCaption: "Materiales: Arcilla y témpera."
+      }
+    }
   },
   {
     label: "Cuadro 3",
     title: "La instalación artística",
     description:
-      "La mitad del camino: equilibrio entre lo recorrido y lo que aún queda por descubrir.",
-    image: "src/img/Capitulo3.jpeg"
+      "“What is the Earth without Art? Just a rock” - Meryl Streep (2017)",
+    image: "src/img/Capitulo3.jpeg",
+    sections: {
+      "Experiencia": {
+        paragraphs: [
+          "Enfrentarnos por primera vez a una instalación artística supuso todo un reto, ya que es un formato tan amplio y abierto que al principio no sabíamos ni por dónde empezar. Tras darle varias vueltas y explorar distintas posibilidades, decidimos centrarnos en el juego con la luz y tomar como punto de partida el universo de Miró. Personalmente, lo que más me gustó de esta experiencia fue la cantidad de capas por las que fue pasando nuestro proyecto. Al principio sentíamos que lo que hacíamos no terminaba de tener sentido y nos encontramos con fallos y cambios de rumbo, pero poco a poco nuestra propuesta fue ganando forma, significado y profundidad. De hecho, pasamos de trabajar únicamente la luz y el estilo de Miró hasta involucrar los cinco sentidos e inspirarnos en distintos referentes artísticos que se centraban en las instalaciones. Para darle vida utilizamos cartulinas negras y papel celofán, logrando que, al proyectar la luz, los colores se reflejaran y transformaran las paredes del aula. Así, nuestros compañeros pudieron sumergirse en la instalación y formar parte de ella pintando sobre las sombras de colores que se proyectaban. Lo más importante de este trabajo ha sido el trabajamos en equipo y cómo hemos aprendimos a respetar que cada una tuviera un ritmo distinto, ya que teníamos tiempo y estábamos todas con un mismo objetivo. Sin embargo, lo más gratificante fue ver el resultado final y sentir la satisfacción de que nuestros compañeros pudieran realmente disfrutaran de la instalación."
+        ],
+        images: [
+          "src/img/Cap3_1.jpeg",
+          "src/img/Cap3_2.jpeg",
+          "src/img/Cap3_3.jpeg"
+        ],
+        groupCaption: "Materiales: Cartulina negra, papel celofán, papel continuo, témperas sólidas y proyector de luz."
+      },
+      "Aplicación en el aula": {
+        paragraphs: [
+          "Me parece muy interesante que los niños y niñas realicen alguna instalación en el aula, ya que permite partir de sus propios intereses y, gracias a su flexibilidad, ofrece la posibilidad de trabajar cualquier tema. Asimismo, requiere que todos participen y propongan ideas, lo que fomenta el trabajo en equipo. Esto, a su vez, hace que acaben formando parte de la propia instalación y transformándola a su medida, de modo que aprenden combinando un enfoque individual con otro grupal. Por otro lado, este formato permite que cada niño y niña siga su propio ritmo mientras aprende, imagina y crea, algo fundamental tanto en esta etapa como en todas las demás."
+        ],
+        images: [
+          "src/img/Cap3_1.jpeg",
+          "src/img/Cap3_2.jpeg",
+          "src/img/Cap3_3.jpeg"
+        ],
+        groupCaption: "Materiales: Cartulina negra, papel celofán, papel continuo, témperas sólidas y proyector de luz."
+      },
+      "Reflexión": {
+        paragraphs: [
+          "Con este trabajo he disfrutado muchísimo, ya que no solo me ha permitido aprender desde la práctica, sino también conocer mejor a mis compañeras y reírme durante todo el proceso. Al mismo tiempo, me ha hecho sentir cierta incertidumbre, y creo que esa antítesis refleja a la perfección lo que significa el arte: disfrutar del proceso mientras vives en la incertidumbre de no saber cuál va a ser el resultado final. Puedes crear tus bocetos y hacerte una idea previa, pero el resultado siempre acaba sorprendiéndote. Además, pienso que haberle podido dedicar varias sesiones ha sido clave para disfrutarlo aún más, porque el arte requiere tiempo para probar y experimentar sin prisas. Por último, me encantó el momento de exponer nuestro proyecto, ver cómo mis compañeras italianas se desenvolvían con tanta soltura en un idioma que no es el suyo y poder comunicarme y conectar con ellas durante todo el proceso. Para mí este trabajo ha sido todo un reto, y creo que juntas hemos sabido superarlo y disfrutarlo."
+        ],
+        images: [
+          "src/img/Cap3_1.jpeg",
+          "src/img/Cap3_2.jpeg",
+          "src/img/Cap3_3.jpeg"
+        ],
+        groupCaption: "Materiales: Cartulina negra, papel celofán, papel continuo, témperas sólidas y proyector de luz."
+      }
+    }
   },
   {
     label: "Cuadro 4",
     title: "Bordando el impacto",
     description:
-      "Momentos de calma para observar los matices, las texturas y la atmósfera del cuarto capítulo.",
-    image: "src/img/Capitulo4.jpeg"
+      "“When I realized that not all people in the world have the same opportunities that I do, I made a vow to help change that.” - Angelina Jolie (2013)",
+    image: "src/img/Capitulo4.jpeg",
+    sections: {
+      "Experiencia": {
+        paragraphs: [
+          "Cuando llevé mi imagen no creí que este taller pudiera llegar a un plano que me hiciera sentir nostalgia. No solo aprendimos nuevas puntadas con la aguja, sino que también tuvimos una charla muy interesante con Tamara. Me encantó cómo nos habló de sus proyectos y me impactó especialmente lo que nos contó sobre todos los niños y niñas que logran expresar sus situaciones difíciles a través del arte. Otra cosa que me pareció muy significativa fue el clima que se generó en el aula: lo concentradas que estábamos y la tranquilidad que se respiraba en el ambiente. Yo conseguí teletransportarme a mi infancia y echar la vista atrás. Creo que todas nos volvimos un poco vulnerables al compartir recuerdos que tenían importancia para nosotras y, sin pretenderlo, la clase se convirtió en un espacio seguro. Me ha encantado descubrir esta técnica, ver cómo la imagen se va transformando poco a poco y notar que, al pasar la aguja por la foto y la cartulina, el mayor grosor exigía más cuidado para que no se rompiera. Me parece una gran metáfora: cuanto más te acercas al centro de algo que ha tenido un impacto en ti, con más cuidado lo tratas. Nunca había probado algo así y el resultado me ha parecido un gran descubrimiento."
+        ],
+        images: [
+          "src/img/Capitulo4.jpeg"
+        ],
+        groupCaption: "Materiales: Fotografía (impresa o en papel de foto), cartulina (opcional), hilo de color y aguja."
+      },
+      "Aplicación en el aula": {
+        paragraphs: [
+          "Llevar el bordado a las aulas me parece una técnica muy interesante para las alumnas y alumnos, ya que les ayuda a desarrollar su motricidad fina. Independientemente de esto, creo que la idea de bordar una foto suya les puede gustar mucho. Aunque probablemente no lo vivan en un plano tan profundo a nivel emocional porque aún no tienen esa misma conciencia, sí que me parece una iniciativa muy atractiva al verse representados en la imagen. Además, resulta una actividad muy relajante con la que se puede crear un clima de aula muy especial."
+        ],
+        images: [
+          "src/img/Capitulo4.jpeg"
+        ],
+        groupCaption: "Materiales: Fotografía (impresa o en papel de foto), cartulina (opcional), hilo de color y aguja."
+      },
+      "Reflexión": {
+        paragraphs: [
+          "Lo que más me impactó durante esta experiencia fueron las anécdotas que nos contó Tamara sobre cómo los niños y niñas son capaces de expresar con el arte todo lo que les cuesta decir con palabras, y, de esta forma nos dejan echarle un ojo a esas mochilas invisibles que cargan con sus problemas. Nunca me hubiera imaginado la cantidad de niños y niñas que sufren; creo que muchas veces vivimos en una burbuja donde ni siquiera nos llegamos a imaginar esas realidades, y sentí mucha impotencia cuando Tamara nos lo contó. Esto me hace pensar en el futuro, en mi próximo alumnado, en cómo podría ayudarles y en el miedo que me da no saber cómo hacerlo. Pero, sobre todo, me hace reflexionar sobre lo importante que es nuestro papel como maestras ya que no solo vamos a enseñarles, sino a crear un espacio seguro donde se puedan sentir acompañados."
+        ],
+        images: [
+          "src/img/Capitulo4.jpeg"
+        ],
+        groupCaption: "Materiales: Fotografía (impresa o en papel de foto), cartulina (opcional), hilo de color y aguja."
+      }
+    }
   },
   {
     label: "Cuadro 5",
     title: "Máscaras en la Educación Infantil",
     description:
-      "El quinto y último capítulo reúne todo lo vivido en una imagen serena de despedida.",
-    image: "src/img/Capitulo5.jpeg"
+      "“Los niños no son el futuro, son el presente, y si queremos cambiar el mundo debemos empezar por escucharlos.” -César Bona (2015)",
+    image: "src/img/Capitulo5.jpeg",
+    sections: {
+      "Experiencia": {
+        paragraphs: [
+          "Surgió la oportunidad de trabajar haciendo máscaras, ya que en el “proyecto de maestras” nos quedamos con ganas de probar esta técnica. Me gustó mucho que al principio fuera un salto al vacío porque nunca lo habíamos probado y, sin dudarlo, decidimos intentarlo. Probamos a hacer una máscara para comprobar que la vaselina hacía que se pudiera quitar el yeso con facilidad, ver el tiempo de secado y hacernos una idea del resultado final. Lo que más nos llamó la atención fue que, mientras íbamos colocando las vendas de yeso, a mi compañera le pareció una experiencia relajante, algo que no sabíamos que podía llegar a suceder. Nos dimos cuenta de que la propuesta podía ser un éxito, y, como la íbamos a llevar a una clase de 5 años, nos pusimos a prepararlo todo: cortamos en pequeñas tiras las vendas de yeso para facilitarle ya el material al alumnado y también decoramos la máscara a nuestro gusto. Finalmente, estuve pensando en cómo podíamos introducir la actividad. Se me ocurrió que, ya que contábamos con una compañera italiana, podíamos aprovechar esa faceta tan original para sorprender a los niños y niñas con un diálogo en el que ella tuviera que hablar en italiano."
+        ],
+        images: [
+          "src/img/Cap5_1.jpeg",
+          "src/img/Cap5_2.jpeg",
+          "src/img/Cap5_3.jpeg"
+        ],
+        groupCaption: "Materiales: Vaselina pura, bandas de yeso y témperas."
+      },
+      "Aplicación en el aula": {
+        paragraphs: [
+          "Tuvimos la oportunidad de llevar nuestra propuesta a un colegio y el resultado nos sorprendió gratamente. Con la pequeña introducción que hicimos con mi compañera hablando italiano despertamos la curiosidad de los niños y niñas y creamos un pequeño ambiente de magia en el que, gracias a nuestra máscara, teníamos el poder de entender lo que decía; esto hizo que el alumnado se metiera en la historia de lleno. Conseguimos que cooperaran, trabajaran juntos para ponerse las vendas de yeso y también trabajamos otros aspectos que no habíamos previsto, como es el caso de la paciencia, ya que todos querían ser los primeros en tener las suyas. Participaron con mucho entusiasmo y me sorprendió ver la concentración que tenían. Después, cada alumno y alumna personalizó su máscara a su gusto y me asombró lo pequeños que son y el talento artístico tan grande que tienen. Fue una experiencia en la que aprendimos mucho; sobre todo, me quedo con lo que nos dijo la profesora: que hasta la niña con dificultades de aprendizaje participó como una más y que no hubo ningún momento de alboroto porque estaban todos muy concentrados."
+        ],
+        images: [
+          "src/img/Cap5_1.jpeg",
+          "src/img/Cap5_2.jpeg",
+          "src/img/Cap5_3.jpeg"
+        ],
+        groupCaption: "Materiales: Vaselina pura, bandas de yeso y témperas."
+      },
+      "Reflexión": {
+        paragraphs: [
+          "Esta experiencia me ha hecho reflexionar sobre el tipo de actividades que llevamos al aula. Creo que muchas veces, por miedo a asumir riesgos, dejamos de proponer dinámicas que los niños y niñas son perfectamente capaces de realizar sin dificultad. De hecho, la profesora de la clase nos confesó que al principio no confiaba mucho en que nuestra propuesta saliera bien, por lo que se quedó muy contenta con el resultado. Asimismo, me ha servido para comprobar lo importante que es probar las actividades antes de llevarlas al aula, ya que permite hacerse una idea más cercana a la realidad sobre cómo van a funcionar. En definitiva, esta vivencia me demuestra que merece la pena arriesgarse, porque los alumnos y alumnas aprenden significativamente cuando lo hacen disfrutando de lo que están haciendo."
+        ],
+        images: [
+          "src/img/Cap5_1.jpeg",
+          "src/img/Cap5_2.jpeg",
+          "src/img/Cap5_3.jpeg"
+        ],
+        groupCaption: "Materiales: Vaselina pura, bandas de yeso y témperas."
+      }
+    }
+  },
+  {
+    label: "Cuadro 6",
+    title: "La performance",
+    description:
+      "“There’s nothing significant in life that can be accomplished as an individual; it is always about the team.”  - Tom Brady (2023)",
+    image: "src/img/Capitulo6.png",
+    sections: {
+      "Experiencia": {
+        paragraphs: [
+          "Al llegar a clase me encontré con mis compañeros haciendo un ejercicio de confianza en el que debían darse las manos e inclinarse hacia atrás. Desde fuera se notaban las miradas de complicidad de cada pareja y cómo todos estaban metidos en su propia burbuja. Me pareció muy interesante observarlo, aunque no entendí la complejidad de esa dinámica hasta que la probé. Después formamos un círculo para pasar un palo de escoba sin decir el nombre de quien lo recibía, comunicándonos solo con la mirada. Si el palo se caía, todos teníamos que dar un salto sincronizado. Esta actividad nos mantuvo atentos y concentrados, y creó un sentimiento de equipo muy especial. A continuación, hicimos otra dinámica en la que una persona empezaba con un movimiento estático y el resto se iba sumando con el gesto o la postura que quisiera, hasta formar parte de un todo. Fue una jornada muy enriquecedora porque pasamos por distintas fases: primero soltamos tensiones y confiamos en los demás, después nació el espíritu de equipo y al final acabamos actuando como un conjunto. Lo que más me llamó la atención fue el cambio entre cómo entró la clase y cómo salió: todos terminamos con una sonrisa, nos habíamos permitido disfrutar y dejarnos llevar, gracias al espacio seguro que construimos con estas dinámicas."
+        ],
+        images: [
+          "src/img/Cap6_1.jpeg",
+          "src/img/Cap6_2.jpeg",
+          "src/img/Cap6_3.jpeg"
+        ],
+        groupCaption: "Materiales: Personas abiertas a expresarse libremente y sin prejuicios."
+      },
+      "Aplicación en el aula": {
+        paragraphs: [
+          "Nunca me había planteado trabajar la performance en Educación Infantil, pero tras probarlo me he dado cuenta de que funcionaría muy bien ya que los niños y niñas la disfrutan y la comprenden incluso mejor que los adultos, ya que sus mentes no están limitadas por prejuicios ni por el qué dirán. Asimismo, permite fomentar valores como la cooperación y la confianza mutua, creando un gran sentimiento de equipo que me parece fundamental para la clase y que ellos y ellas se puedan ayudar cuando lo necesiten. Por último, también comprobé que favorece la relajación y ayuda a establecer un clima de aula excelente, por lo que considero que es una herramienta imprescindible para llevar a cabo en el colegio."
+        ],
+        images: [
+          "src/img/Cap6_1.jpeg",
+          "src/img/Cap6_2.jpeg",
+          "src/img/Cap6_3.jpeg"
+        ],
+        groupCaption: "Materiales: Personas abiertas a expresarse libremente y sin prejuicios."
+      },
+      "Reflexión": {
+        paragraphs: [
+          "Durante estos cuatro años que llevo de carrera me ha parecido difícil interactuar con compañeros que no iban a mi mismo grupo o no pertenecían a mi grupo de amigos, y esta práctica me ha hecho ver que a veces no hace falta forzar interacciones, y que con un clima adecuado estas interacciones salen naturales y se puede sentir una conexión con una persona con la que no hablas mucho. Por ello me parece fundamental la tarea del profesorado, ya que no solo tienen que enseñar, sino ofrecer herramientas que no solo favorezcan la integración, sino que vayan más allá y se establezca un sentimiento de confianza. Además, considero que esta práctica te deja ser tú mismo sin que otros te puedan juzgar; cada uno puede hacer el gesto o sonido que quiera y todos son válidos (es más, cuanto más original mejor), así que se fomenta la imaginación y creatividad, fundamentales para resolver problemas y dar sentido a nuestra vida y humanidad."
+        ],
+        images: [
+          "src/img/Cap6_1.jpeg",
+          "src/img/Cap6_2.jpeg",
+          "src/img/Cap6_3.jpeg"
+        ],
+        groupCaption: "Materiales: Personas abiertas a expresarse libremente y sin prejuicios."
+      }
+    }
   }
 ];
 
@@ -103,6 +279,10 @@ const btnNext = document.getElementById("btn-next");
 const modalBackdrop = document.getElementById("modal-backdrop");
 const modalCard = document.getElementById("modal-card");
 const modalClose = document.getElementById("modal-close");
+const modalPlacardView = document.getElementById("modal-placard-view");
+const modalPlacardLabel = document.getElementById("modal-placard-label");
+const modalPlacardTitle = document.getElementById("modal-placard-title");
+const modalPlacardDesc = document.getElementById("modal-placard-desc");
 const modalMenuView = document.getElementById("modal-menu-view");
 const modalSections = document.getElementById("modal-sections");
 const modalYear = document.getElementById("modal-year");
@@ -172,6 +352,11 @@ function renderTimeline() {
       <h3 class="card-title">${item.title}</h3>
       <p class="card-desc">${item.description}</p>
     `;
+
+    content.addEventListener("click", (e) => {
+      e.stopPropagation();
+      if (!dragState.moved) openPlacardModal(item, content);
+    });
 
     card.appendChild(frame);
     card.appendChild(content);
@@ -353,8 +538,50 @@ window.addEventListener("keydown", (e) => {
  */
 function showMenuView() {
   modalCard.classList.remove("modal-card--detail");
+  modalPlacardView.hidden = true;
   modalDetailView.hidden = true;
   modalMenuView.hidden = false;
+}
+
+function setModalOrigin(item, sourceEl) {
+  modalBackdrop.style.setProperty("--painting-bg", `url("${item.image}")`);
+
+  if (sourceEl) {
+    const rect = sourceEl.getBoundingClientRect();
+    const cx = rect.left + rect.width / 2;
+    const cy = rect.top + rect.height / 2;
+    const dx = cx - window.innerWidth / 2;
+    const dy = cy - window.innerHeight / 2;
+
+    modalCard.style.setProperty("--origin-x", `${dx}px`);
+    modalCard.style.setProperty("--origin-y", `${dy}px`);
+    modalCard.style.setProperty("--origin-scale", "0.24");
+    document.body.style.setProperty("--zoom-origin", `${cx}px ${cy}px`);
+  } else {
+    modalCard.style.setProperty("--origin-x", "0px");
+    modalCard.style.setProperty("--origin-y", "0px");
+    modalCard.style.setProperty("--origin-scale", "0.92");
+    document.body.style.setProperty("--zoom-origin", "50% 50%");
+  }
+}
+
+function openPlacardModal(item, sourceEl) {
+  modalCard.classList.remove("modal-card--detail");
+  modalMenuView.hidden = true;
+  modalDetailView.hidden = true;
+  modalPlacardView.hidden = false;
+
+  modalPlacardLabel.textContent = item.label;
+  modalPlacardTitle.textContent = item.title;
+  modalPlacardDesc.innerHTML = item.description;
+
+  setModalOrigin(item, sourceEl);
+
+  void modalCard.offsetWidth;
+  document.body.classList.add("is-modal-open");
+  modalBackdrop.classList.add("is-open");
+  modalBackdrop.setAttribute("aria-hidden", "false");
+  modalClose.focus();
 }
 
 const modalDetailBody = modalDetailView.querySelector(".modal-detail-body");
@@ -455,25 +682,7 @@ function openModal(item, sourceEl) {
     modalSections.appendChild(btn);
   });
 
-  modalBackdrop.style.setProperty("--painting-bg", `url("${item.image}")`);
-
-  if (sourceEl) {
-    const rect = sourceEl.getBoundingClientRect();
-    const cx = rect.left + rect.width / 2;
-    const cy = rect.top + rect.height / 2;
-    const dx = cx - window.innerWidth / 2;
-    const dy = cy - window.innerHeight / 2;
-
-    modalCard.style.setProperty("--origin-x", `${dx}px`);
-    modalCard.style.setProperty("--origin-y", `${dy}px`);
-    modalCard.style.setProperty("--origin-scale", "0.24");
-    document.body.style.setProperty("--zoom-origin", `${cx}px ${cy}px`);
-  } else {
-    modalCard.style.setProperty("--origin-x", "0px");
-    modalCard.style.setProperty("--origin-y", "0px");
-    modalCard.style.setProperty("--origin-scale", "0.92");
-    document.body.style.setProperty("--zoom-origin", "50% 50%");
-  }
+  setModalOrigin(item, sourceEl);
 
   void modalCard.offsetWidth;
   document.body.classList.add("is-modal-open");
